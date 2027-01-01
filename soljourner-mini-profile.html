@@ -1,0 +1,316 @@
+<!--
+
+  ===== Find & Replace (use "replace all") =====
+
+    [CHARACTER NAME]           : the name under the picture
+    [CHARACTER LINK]           : where the picture and name go when clicked
+    [ID]                       : the label on the picture, like MYO-000
+    [PRONOUNS]                 : like they/them
+    [SUBTYPE]                  : like Ice Giant
+    [RARITY]                   : like Planetary. For another rarity's color, change the
+                                 var(--planetary) in front of it, like var(--cosmic)
+    [ARTIST] / [ARTIST LINK]   : who drew the picture
+    [PERSON 1]                 : someone in the relationships tab, same for [PERSON 2]
+    [ID 1]                     : their ID, like MYO-000. If they have none, delete it and the ":"
+    [PERSON 1 LINK]            : where their picture and name go when clicked
+    [RELATIONSHIP 1]           : what they are to your character, like Friends
+    [PERSON 1 NOTE]            : a few words about them, like "grew up together"
+
+
+  ===== Images (find and replace these links) =====
+
+    Picture  : https://placehold.co/440x400/28252f/766f84?text=picture
+    Person 1 : https://placehold.co/128x128/28252f/766f84?text=1
+    Person 2 : https://placehold.co/128x128/28252f/766f84?text=2
+
+    The picture crops to fill 220 x 200px, and the people crop to 64 x 64px, so something
+    close to square works best.
+
+
+  ===== Colors (change these right below and they change everywhere) =====
+
+    --main         : name, titles, links and part names
+    --line         : outlines and dividers
+    --card         : card background
+    --panel        : ID label and row stripes
+    --text         : plain text
+    --soft         : small labels
+    --scroll       : scrollbars
+    --tab          : tab buttons and trait headings
+    --planetary    : rarity names, same for the four below
+    --cosmic       :
+    --stellar      :
+    --singularity  :
+    --solstice     : for Solstice Seasonal
+
+
+  ===== Tabs =====
+
+    Design notes  : one row per part, as name, description, color. To add one, copy from one
+                    "row" comment to the next. Change the color box's background and the code
+                    written in it together. Every other row has a striped background.
+    Trait list    : to add a trait, copy a line marked "trait". To add a group, copy from one
+                    "group" comment to the next. Each rarity has an example line, so copy
+                    the one with the rarity you need.
+    About         : a list. To add to it, copy a whole bullet line. To change the bullets,
+                    replace all fa-star with another icon, like fa-comet.
+    Backstory     : plain paragraphs.
+    Relationships : one block per person. To add one, copy from one "person" comment to the
+                    next. Every other block has a striped background.
+
+    Long text scrolls. To change an icon, change it on the tab button and in the title.
+
+
+  ===== More than one on a page =====
+
+    In the second copy, replace all cc- with cc2- or the buttons will open the wrong card.
+
+-->
+<div class="d-flex flex-wrap justify-content-center" style="
+--main: #c2a9ff;
+--line: #786f86;
+--card: #1e1c23;
+--panel: #292530;
+--text: #e5e1ed;
+--soft: #b3aabe;
+--scroll: #5a5072;
+--tab: #6f50ac;
+--planetary: #5f9dff;
+--cosmic: #804ada;
+--stellar: #ffba36;
+--singularity: #d03831;
+--solstice: #abd557;
+font-size: 12px;">
+	<!-- CARD START -->
+	<div style="width: 222px; margin: 8px;">
+		<!-- picture and ID -->
+		<div style="background: var(--line); padding: 1px 1px 0 1px; clip-path: polygon(0px 0px, 208px 0px, 222px 14px, 222px 201px, 0px 201px);">
+			<a href="[CHARACTER LINK]" class="d-block" style="height: 200px; padding: 8px; background-color: var(--panel); background-image: url(https://placehold.co/440x400/28252f/766f84?text=picture); background-position: center; background-repeat: no-repeat; background-size: cover; clip-path: polygon(0px 0px, 206.6px 0px, 220px 13.4px, 220px 200px, 0px 200px);">
+				<span class="d-inline-block" style="background: var(--panel); border-left: 2px solid var(--main); color: var(--text); padding: 0 6px; font-size: 10px; letter-spacing: .6px; line-height: 25px;">[ID]</span>
+			</a>
+		</div>
+		<!-- name and facts -->
+		<div style="background: var(--line); height: 147px; padding: 0 1px 1px 1px; clip-path: polygon(0px 0px, 222px 0px, 222px 147px, 14px 147px, 0px 133px);">
+			<div class="d-flex flex-column" style="background: var(--card); height: 146px; clip-path: polygon(0px 0px, 220px 0px, 220px 146px, 13.4px 146px, 0px 132.6px);">
+				<a href="[CHARACTER LINK]" class="d-block font-weight-bold" style="color: var(--main); font-size: 16px; line-height: 20px; padding: 12px 15px 6px 15px;">[CHARACTER NAME]</a>
+				<!-- pronouns, species, subtype, rarity -->
+				<div class="d-flex justify-content-between align-items-center" style="background: var(--panel); color: var(--text); height: 24px; padding: 0 15px;">
+					<span class="font-weight-bold text-uppercase" style="color: var(--soft); font-size: 10px; letter-spacing: .6px;">Pronouns</span>
+					<span>[PRONOUNS]</span>
+				</div>
+				<div class="d-flex justify-content-between align-items-center" style="color: var(--text); height: 24px; padding: 0 15px;">
+					<span class="font-weight-bold text-uppercase" style="color: var(--soft); font-size: 10px; letter-spacing: .6px;">Species</span>
+					<a style="color: var(--main);" href="https://soljourners-sss.com/">Soljourner <i class="fa-duotone fa-regular fa-arrow-up-right-from-square fa-sm"></i></a>
+				</div>
+				<div class="d-flex justify-content-between align-items-center" style="background: var(--panel); color: var(--text); height: 24px; padding: 0 15px;">
+					<span class="font-weight-bold text-uppercase" style="color: var(--soft); font-size: 10px; letter-spacing: .6px;">Subtype</span>
+					<span>[SUBTYPE]</span>
+				</div>
+				<div class="d-flex justify-content-between align-items-center" style="color: var(--text); height: 24px; padding: 0 15px;">
+					<span class="font-weight-bold text-uppercase" style="color: var(--soft); font-size: 10px; letter-spacing: .6px;">Rarity</span>
+					<span style="color: var(--planetary);">[RARITY]</span>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- CARD END -->
+	<!-- INFO CARD START -->
+	<div class="d-flex" style="position: relative; margin: 8px; padding-bottom: 24px;">
+		<div style="flex-shrink: 0; width: 276px; height: 348px; padding: 1px; background: var(--line); clip-path: polygon(0px 0px, 262px 0px, 276px 14px, 276px 348px, 14px 348px, 0px 334px);">
+			<div class="d-flex flex-column" style="height: 346px; padding: 14px 0; background: var(--card); clip-path: polygon(0px 0px, 260.6px 0px, 274px 13.4px, 274px 346px, 13.4px 346px, 0px 332.6px);">
+				<!-- tab pages -->
+				<div class="tab-content" style="flex: 1 1 0px; min-height: 0;">
+					<!-- DESIGN NOTES -->
+					<div class="tab-pane fade show active" id="cc-notes" style="height: 100%;">
+						<div class="d-flex flex-column" style="height: 100%;">
+							<div class="d-flex display-3 text-uppercase justify-content-between align-items-center" style="color: var(--main); font-size: 16px; line-height: 20px; padding: 0 15px;">Design Notes <i class="fa-duotone fa-regular fa-palette"></i></div>
+							<hr style="width: 100%; margin: 10px 0 0 0; border: 0; border-top: 1px solid var(--line);">
+							<!-- this part scrolls -->
+							<div style="flex: 1 1 0px; min-height: 0; overflow-y: auto; color: var(--text); line-height: 18px; scrollbar-width: thin; scrollbar-color: var(--scroll) var(--card);">
+								<!-- row -->
+								<div class="d-flex" style="background: var(--panel); padding: 6px 15px;">
+									<div style="flex: 1 1 0px; min-width: 0; margin-right: 10px;"><span class="font-weight-bold" style="color: var(--main);">Hair:</span> content</div>
+									<div>
+										<div class="text-center" style="width: 56px; height: 18px; line-height: 18px; font-size: 10px; background: #d8c7f7; color: #222222; clip-path: polygon(0px 0px, 51px 0px, 56px 5px, 56px 18px, 5px 18px, 0px 13px);">#d8c7f7</div>
+									</div>
+								</div>
+								<!-- row -->
+								<div class="d-flex" style="padding: 6px 15px;">
+									<div style="flex: 1 1 0px; min-width: 0; margin-right: 10px;"><span class="font-weight-bold" style="color: var(--main);">Skin:</span> content</div>
+									<div>
+										<div class="text-center" style="width: 56px; height: 18px; line-height: 18px; font-size: 10px; background: #f1d3c0; color: #222222; clip-path: polygon(0px 0px, 51px 0px, 56px 5px, 56px 18px, 5px 18px, 0px 13px);">#f1d3c0</div>
+									</div>
+								</div>
+								<!-- row -->
+								<div class="d-flex" style="background: var(--panel); padding: 6px 15px;">
+									<div style="flex: 1 1 0px; min-width: 0; margin-right: 10px;"><span class="font-weight-bold" style="color: var(--main);">Eyes:</span> a second color box goes under the first, like this</div>
+									<div>
+										<div class="text-center" style="width: 56px; height: 18px; line-height: 18px; font-size: 10px; background: #3a3550; color: #ffffff; clip-path: polygon(0px 0px, 51px 0px, 56px 5px, 56px 18px, 5px 18px, 0px 13px);">#3a3550</div>
+										<div class="text-center" style="width: 56px; height: 18px; line-height: 18px; margin-top: 3px; font-size: 10px; background: #a9c6ee; color: #222222; clip-path: polygon(0px 0px, 51px 0px, 56px 5px, 56px 18px, 5px 18px, 0px 13px);">#a9c6ee</div>
+									</div>
+								</div>
+								<!-- row -->
+								<div class="d-flex" style="padding: 6px 15px;">
+									<div style="flex: 1 1 0px; min-width: 0; margin-right: 10px;"><span class="font-weight-bold" style="color: var(--main);">Outfit:</span> lorem ipsum dolor sit amet, consectetur adipiscing elit</div>
+									<div>
+										<div class="text-center" style="width: 56px; height: 18px; line-height: 18px; font-size: 10px; background: #f6efe4; color: #222222; clip-path: polygon(0px 0px, 51px 0px, 56px 5px, 56px 18px, 5px 18px, 0px 13px);">#f6efe4</div>
+									</div>
+								</div>
+								<!-- row -->
+								<div class="d-flex" style="background: var(--panel); padding: 6px 15px;">
+									<div style="flex: 1 1 0px; min-width: 0; margin-right: 10px;"><span class="font-weight-bold" style="color: var(--main);">Accessories:</span> content</div>
+									<div>
+										<div class="text-center" style="width: 56px; height: 18px; line-height: 18px; font-size: 10px; background: #f3d98b; color: #222222; clip-path: polygon(0px 0px, 51px 0px, 56px 5px, 56px 18px, 5px 18px, 0px 13px);">#f3d98b</div>
+									</div>
+								</div>
+								<!-- row -->
+								<div class="d-flex" style="padding: 6px 15px;">
+									<div style="flex: 1 1 0px; min-width: 0; margin-right: 10px;"><span class="font-weight-bold" style="color: var(--main);">Markings:</span> content</div>
+									<div>
+										<div class="text-center" style="width: 56px; height: 18px; line-height: 18px; font-size: 10px; background: #8f6fc4; color: #ffffff; clip-path: polygon(0px 0px, 51px 0px, 56px 5px, 56px 18px, 5px 18px, 0px 13px);">#8f6fc4</div>
+									</div>
+								</div>
+								<!-- add more rows above this line -->
+							</div>
+						</div>
+					</div>
+					<!-- TRAIT LIST -->
+					<div class="tab-pane fade" id="cc-traits" style="height: 100%;">
+						<div class="d-flex flex-column" style="height: 100%;">
+							<div class="d-flex display-3 text-uppercase justify-content-between align-items-center" style="color: var(--main); font-size: 16px; line-height: 20px; padding: 0 15px;">Trait List <i class="fa-duotone fa-regular fa-list-ul"></i></div>
+							<hr style="width: 100%; margin: 10px 0 0 0; border: 0; border-top: 1px solid var(--line);">
+							<!-- this part scrolls -->
+							<div style="flex: 1 1 0px; min-height: 0; overflow-y: auto; padding: 12px 15px 0 15px; color: var(--text); line-height: 18px; scrollbar-width: thin; scrollbar-color: var(--scroll) var(--card);">
+								<!-- group -->
+								<div class="d-flex" style="margin: 0 0 5px 0;">
+									<span class="font-weight-bold text-uppercase text-white" style="background: var(--tab); height: 20px; line-height: 20px; padding: 0 3px 0 8px; font-size: 10px; letter-spacing: .6px; clip-path: polygon(0px 0px, 100% 0px, 100% 100%, 5px 100%, 0px 15px);">Trait Group</span>
+									<span style="background: var(--tab); width: 7px; height: 20px; margin-left: -1px; clip-path: polygon(0px 0px, 2px 0px, 7px 5px, 7px 20px, 0px 20px);"></span>
+								</div>
+								<!-- trait --><div style="margin-bottom: 6px;"><span style="color: var(--main);">Trait name</span> (<span style="color: var(--planetary);">Planetary</span>) (details)</div>
+								<!-- group -->
+								<div class="d-flex" style="margin: 12px 0 5px 0;">
+									<span class="font-weight-bold text-uppercase text-white" style="background: var(--tab); height: 20px; line-height: 20px; padding: 0 3px 0 8px; font-size: 10px; letter-spacing: .6px; clip-path: polygon(0px 0px, 100% 0px, 100% 100%, 5px 100%, 0px 15px);">Trait Group</span>
+									<span style="background: var(--tab); width: 7px; height: 20px; margin-left: -1px; clip-path: polygon(0px 0px, 2px 0px, 7px 5px, 7px 20px, 0px 20px);"></span>
+								</div>
+								<!-- trait --><div style="margin-bottom: 6px;"><span style="color: var(--main);">Trait name</span> (<span style="color: var(--cosmic);">Cosmic</span>) (details)</div>
+								<!-- trait --><div style="margin-bottom: 6px;"><span style="color: var(--main);">Trait name</span> (<span style="color: var(--stellar);">Stellar</span>)</div>
+								<!-- group -->
+								<div class="d-flex" style="margin: 12px 0 5px 0;">
+									<span class="font-weight-bold text-uppercase text-white" style="background: var(--tab); height: 20px; line-height: 20px; padding: 0 3px 0 8px; font-size: 10px; letter-spacing: .6px; clip-path: polygon(0px 0px, 100% 0px, 100% 100%, 5px 100%, 0px 15px);">Trait Group</span>
+									<span style="background: var(--tab); width: 7px; height: 20px; margin-left: -1px; clip-path: polygon(0px 0px, 2px 0px, 7px 5px, 7px 20px, 0px 20px);"></span>
+								</div>
+								<!-- trait --><div style="margin-bottom: 6px;"><span style="color: var(--main);">Trait name</span> (<span style="color: var(--singularity);">Singularity</span>) (lorem ipsum dolor sit amet)</div>
+								<!-- trait --><div style="margin-bottom: 6px;"><span style="color: var(--main);">Trait name</span> (<span style="color: var(--solstice);">Solstice Seasonal</span>)</div>
+								<!-- add more groups above this line -->
+							</div>
+						</div>
+					</div>
+					<!-- ABOUT -->
+					<div class="tab-pane fade" id="cc-about" style="height: 100%;">
+						<div class="d-flex flex-column" style="height: 100%;">
+							<div class="d-flex display-3 text-uppercase justify-content-between align-items-center" style="color: var(--main); font-size: 16px; line-height: 20px; padding: 0 15px;">About <i class="fa-duotone fa-regular fa-user"></i></div>
+							<hr style="width: 100%; margin: 10px 0 0 0; border: 0; border-top: 1px solid var(--line);">
+							<!-- this part scrolls -->
+							<div style="flex: 1 1 0px; min-height: 0; overflow-y: auto; padding: 12px 15px 0 15px; color: var(--text); line-height: 18px; scrollbar-width: thin; scrollbar-color: var(--scroll) var(--card);">
+								<ul class="fa-ul" style="margin: 0 0 0 22px; padding: 0;">
+									<li style="margin-bottom: 6px;"><span class="fa-li" style="color: var(--main);"><i class="fa-duotone fa-regular fa-star"></i></span>lorem ipsum dolor sit amet, consectetur adipiscing elit</li>
+									<li style="margin-bottom: 6px;"><span class="fa-li" style="color: var(--main);"><i class="fa-duotone fa-regular fa-star"></i></span>sed do eiusmod tempor incididunt ut labore et dolore</li>
+									<li style="margin-bottom: 6px;"><span class="fa-li" style="color: var(--main);"><i class="fa-duotone fa-regular fa-star"></i></span>ut enim ad minim veniam, quis nostrud exercitation</li>
+									<li style="margin-bottom: 6px;"><span class="fa-li" style="color: var(--main);"><i class="fa-duotone fa-regular fa-star"></i></span>duis aute irure dolor in reprehenderit in voluptate</li>
+									<!-- add more above this line -->
+								</ul>
+							</div>
+						</div>
+					</div>
+					<!-- BACKSTORY -->
+					<div class="tab-pane fade" id="cc-backstory" style="height: 100%;">
+						<div class="d-flex flex-column" style="height: 100%;">
+							<div class="d-flex display-3 text-uppercase justify-content-between align-items-center" style="color: var(--main); font-size: 16px; line-height: 20px; padding: 0 15px;">Backstory <i class="fa-duotone fa-regular fa-book-open"></i></div>
+							<hr style="width: 100%; margin: 10px 0 0 0; border: 0; border-top: 1px solid var(--line);">
+							<!-- this part scrolls -->
+							<div style="flex: 1 1 0px; min-height: 0; overflow-y: auto; padding: 12px 15px 0 15px; color: var(--text); line-height: 18px; scrollbar-width: thin; scrollbar-color: var(--scroll) var(--card);">
+								<p style="margin: 0 0 8px 0;">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+								<p style="margin: 0 0 8px 0;">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+								<!-- add more paragraphs above this line -->
+							</div>
+						</div>
+					</div>
+					<!-- RELATIONSHIPS -->
+					<div class="tab-pane fade" id="cc-relationships" style="height: 100%;">
+						<div class="d-flex flex-column" style="height: 100%;">
+							<div class="d-flex display-3 text-uppercase justify-content-between align-items-center" style="color: var(--main); font-size: 16px; line-height: 20px; padding: 0 15px;">Relationships <i class="fa-duotone fa-regular fa-heart"></i></div>
+							<hr style="width: 100%; margin: 10px 0 0 0; border: 0; border-top: 1px solid var(--line);">
+							<!-- this part scrolls -->
+							<div style="flex: 1 1 0px; min-height: 0; overflow-y: auto; color: var(--text); line-height: 18px; scrollbar-width: thin; scrollbar-color: var(--scroll) var(--card);">
+								<!-- person -->
+								<div class="d-flex align-items-center" style="background: var(--panel); padding: 10px 15px;">
+									<div style="flex-shrink: 0; width: 66px; height: 66px; margin-right: 12px; padding: 1px; background: var(--line); clip-path: polygon(0px 0px, 56px 0px, 66px 10px, 66px 66px, 10px 66px, 0px 56px);">
+										<a href="[PERSON 1 LINK]" title="[PERSON 1]" class="d-block" style="height: 64px; background-color: var(--panel); background-image: url(https://placehold.co/128x128/28252f/766f84?text=1); background-position: center; background-repeat: no-repeat; background-size: cover; clip-path: polygon(0px 0px, 54.6px 0px, 64px 9.4px, 64px 64px, 9.4px 64px, 0px 54.6px);">&nbsp;</a>
+									</div>
+									<div style="flex: 1 1 0px; min-width: 0;">
+										<a href="[PERSON 1 LINK]" class="d-block font-weight-bold" style="color: var(--main); font-size: 14px; line-height: 20px;">[ID 1]: [PERSON 1]</a>
+										<div style="color: var(--soft); font-size: 11px; line-height: 16px; margin-bottom: 2px;">[RELATIONSHIP 1]</div>
+										<div>[PERSON 1 NOTE]</div>
+									</div>
+								</div>
+								<!-- person -->
+								<div class="d-flex align-items-center" style="padding: 10px 15px;">
+									<div style="flex-shrink: 0; width: 66px; height: 66px; margin-right: 12px; padding: 1px; background: var(--line); clip-path: polygon(0px 0px, 56px 0px, 66px 10px, 66px 66px, 10px 66px, 0px 56px);">
+										<a href="[PERSON 2 LINK]" title="[PERSON 2]" class="d-block" style="height: 64px; background-color: var(--panel); background-image: url(https://placehold.co/128x128/28252f/766f84?text=2); background-position: center; background-repeat: no-repeat; background-size: cover; clip-path: polygon(0px 0px, 54.6px 0px, 64px 9.4px, 64px 64px, 9.4px 64px, 0px 54.6px);">&nbsp;</a>
+									</div>
+									<div style="flex: 1 1 0px; min-width: 0;">
+										<a href="[PERSON 2 LINK]" class="d-block font-weight-bold" style="color: var(--main); font-size: 14px; line-height: 20px;">[ID 2]: [PERSON 2]</a>
+										<div style="color: var(--soft); font-size: 11px; line-height: 16px; margin-bottom: 2px;">[RELATIONSHIP 2]</div>
+										<div>[PERSON 2 NOTE]</div>
+									</div>
+								</div>
+								<!-- add more people above this line -->
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- tab buttons -->
+		<ul class="nav flex-column" style="flex-shrink: 0; width: 34px; margin: 26px 0 0 0; padding: 0; list-style: none;">
+			<li class="nav-item" style="width: 34px; height: 34px; margin-bottom: 6px; background: var(--tab); clip-path: polygon(0px 0px, 26px 0px, 34px 8px, 34px 34px, 0px 34px);">
+				<a class="active btn btn-outline-warning border-0 rounded-0 w-100 h-100 p-0 d-flex align-items-center justify-content-center" style="font-size: 14px; box-shadow: none; mix-blend-mode: luminosity;" data-toggle="tab" href="#cc-notes" title="Design notes"><i class="fa-duotone fa-regular fa-palette"></i></a>
+			</li>
+			<li class="nav-item" style="width: 34px; height: 34px; margin-bottom: 6px; background: var(--tab); clip-path: polygon(0px 0px, 26px 0px, 34px 8px, 34px 34px, 0px 34px);">
+				<a class="btn btn-outline-warning border-0 rounded-0 w-100 h-100 p-0 d-flex align-items-center justify-content-center" style="font-size: 14px; box-shadow: none; mix-blend-mode: luminosity;" data-toggle="tab" href="#cc-traits" title="Trait list"><i class="fa-duotone fa-regular fa-list-ul"></i></a>
+			</li>
+			<li class="nav-item" style="width: 34px; height: 34px; margin-bottom: 6px; background: var(--tab); clip-path: polygon(0px 0px, 26px 0px, 34px 8px, 34px 34px, 0px 34px);">
+				<a class="btn btn-outline-warning border-0 rounded-0 w-100 h-100 p-0 d-flex align-items-center justify-content-center" style="font-size: 14px; box-shadow: none; mix-blend-mode: luminosity;" data-toggle="tab" href="#cc-about" title="About"><i class="fa-duotone fa-regular fa-user"></i></a>
+			</li>
+			<li class="nav-item" style="width: 34px; height: 34px; margin-bottom: 6px; background: var(--tab); clip-path: polygon(0px 0px, 26px 0px, 34px 8px, 34px 34px, 0px 34px);">
+				<a class="btn btn-outline-warning border-0 rounded-0 w-100 h-100 p-0 d-flex align-items-center justify-content-center" style="font-size: 14px; box-shadow: none; mix-blend-mode: luminosity;" data-toggle="tab" href="#cc-backstory" title="Backstory"><i class="fa-duotone fa-regular fa-book-open"></i></a>
+			</li>
+			<li class="nav-item" style="width: 34px; height: 34px; margin-bottom: 6px; background: var(--tab); clip-path: polygon(0px 0px, 26px 0px, 34px 8px, 34px 34px, 0px 34px);">
+				<a class="btn btn-outline-warning border-0 rounded-0 w-100 h-100 p-0 d-flex align-items-center justify-content-center" style="font-size: 14px; box-shadow: none; mix-blend-mode: luminosity;" data-toggle="tab" href="#cc-relationships" title="Relationships"><i class="fa-duotone fa-regular fa-heart"></i></a>
+			</li>
+		</ul>
+		<!-- CREDITS START. Please keep the design, code and popup menu credits. Popup menu by Aurorean: https://toyhou.se/35200313.snippet-toggle-popup-menu -->
+		<div style="position: absolute; bottom: 0; left: 0; width: 276px; height: 16px; font-size: 11px; line-height: 16px;">
+			<div class="text-right">
+				<a class="text-muted text-uppercase" style="letter-spacing: 1px;" data-toggle="collapse" href="#" data-target=".cc-credits"><i class="fa-duotone fa-regular fa-circle-info" style="margin-right: 5px;"></i>Credits</a>
+			</div>
+			<!-- popup, opens upward -->
+			<div class="collapse fade cc-credits" style="position: absolute; bottom: 100%; left: 36px; width: 240px; margin: 0 0 8px 0; z-index: 5; font-size: 11px; transition: 0s; background: var(--card); border: 1px solid var(--line); color: var(--text); line-height: 18px;">
+				<div class="d-flex justify-content-between align-items-center" style="background: var(--panel); border-bottom: 1px solid var(--line); padding: 6px 12px;">
+					<span class="display-3 text-uppercase" style="color: var(--main); font-size: 14px; line-height: 18px;">Credits</span>
+					<a style="color: var(--soft);" data-toggle="collapse" href="#" data-target=".cc-credits"><i class="fa-duotone fa-regular fa-xmark"></i></a>
+				</div>
+				<ul style="max-height: 200px; overflow-y: auto; margin: 0; padding: 10px 12px 6px 28px;">
+					<li style="margin-bottom: 4px;">Art: <a style="color: var(--main);" href="[ARTIST LINK]">[ARTIST]</a></li>
+					<li style="margin-bottom: 4px;">Species: <a style="color: var(--main);" href="https://soljourners-sss.com/">Soljourner</a></li>
+					<li style="margin-bottom: 4px;">Design: based on <a style="color: var(--main);" href="https://soljourners-sss.com/">Soljourners</a>, with permission</li>
+					<li style="margin-bottom: 4px;">Code: @Foleso</li>
+					<li style="margin-bottom: 4px;">Popup menu: <a style="color: var(--main);" href="https://toyhou.se/35200313.snippet-toggle-popup-menu">Toggle Popup Menu</a> by @Aurorean</li>
+					<!-- add more credits above this line -->
+				</ul>
+			</div>
+		</div>
+		<!-- CREDITS END -->
+	</div>
+	<!-- INFO CARD END -->
+</div>
